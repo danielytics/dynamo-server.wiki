@@ -18,6 +18,7 @@ Content Database | planned
 Comprehensive in-game help system | planned
 Board and mail system | planned
 Communication/chat channels | planned
+Reloadable code (without disconnecting players) | partial
 Climate, season and weather system | planned
 Day and night cycle | planned
 Biomes and terrain types | planned
