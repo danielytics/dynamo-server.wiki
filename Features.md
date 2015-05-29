@@ -6,6 +6,7 @@ MXP | started
 MCCP | planned
 GMCP | planned
 MSSP | planned
+MDSP | planned
 Command Parser | completed
 Async TCP Server | completed
 Telnet feature negotiation | started
