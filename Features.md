@@ -1,6 +1,6 @@
 Feature | Status
 --------|---------------------
-ANSI Color | planned
+ANSI Color | started
 xterm 256 Color | planned
 MXP | started
 MCCP | planned
